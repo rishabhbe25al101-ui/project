@@ -70,7 +70,15 @@ For each `k` value (3, 5, 8), the notebook outputs:
 .
 ├── pixel_project.ipynb   # Main analysis notebook
 └── README.md             # Project documentation
+
 ```
+##Team Member
+
+1.Rishabh Singh (Team leader)
+2.Rishabh Srivastava
+3.Ritesh Yadav
+4.Ojas Tiwari
+5.Priyanshu Singh
 
 ## License
 
